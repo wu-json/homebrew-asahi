@@ -5,23 +5,23 @@ class Mast < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wu-json/mast/releases/download/v0.2.2/mast_0.2.2_darwin_arm64.tar.gz"
-      sha256 "1af8dbf97e395e6410a791a38796ffbbf171c2c5d8efaf584f532cd08709b42a"
+      url "https://github.com/wu-json/mast/releases/download/v0.3.0/mast_0.3.0_darwin_arm64.tar.gz"
+      sha256 "0cbe50a8ef82b4b72b7aea97541a9e23f42e2271f1c512ede4ad756f35c9c1ff"
     end
     on_intel do
-      url "https://github.com/wu-json/mast/releases/download/v0.2.2/mast_0.2.2_darwin_amd64.tar.gz"
-      sha256 "dce99da615074f46b7f1b04855211b5042adb6df7b664b7cfb04906a5c02457f"
+      url "https://github.com/wu-json/mast/releases/download/v0.3.0/mast_0.3.0_darwin_amd64.tar.gz"
+      sha256 "f1f1c5c4b99d875f4d482bb86ab64527fb87430f404180c25b51c5b5ad143678"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wu-json/mast/releases/download/v0.2.2/mast_0.2.2_linux_arm64.tar.gz"
-      sha256 "8f7b0b804ee39dfb0a8ff288d53fad084d275670f3658b32fff0d2f2ef698ee6"
+      url "https://github.com/wu-json/mast/releases/download/v0.3.0/mast_0.3.0_linux_arm64.tar.gz"
+      sha256 "fc6cf84d873cbb14ec4a7396c85d873e93464a8ed28d945ef5ab772ea703f6ce"
     end
     on_intel do
-      url "https://github.com/wu-json/mast/releases/download/v0.2.2/mast_0.2.2_linux_amd64.tar.gz"
-      sha256 "a282dd46b0e0df10f7344f1d8bd042fc7468fccfa80f80fb08d1b313d27aeb4d"
+      url "https://github.com/wu-json/mast/releases/download/v0.3.0/mast_0.3.0_linux_amd64.tar.gz"
+      sha256 "a286fc72a17b42e437ffcf09a868908cb558d0d170ea05570037292f12fa36ee"
     end
   end
 
