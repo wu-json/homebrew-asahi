@@ -15,7 +15,7 @@ From the repository root:
 just update-formula <name>
 ```
 
-`<name>` is the formula stem: for `Formula/curse.rb`, use `curse`.
+`<name>` is the formula stem: for `Formula/mast.rb`, use `mast`.
 
 To re-download archives and rewrite checksums even when the version string is already current:
 

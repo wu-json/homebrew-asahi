@@ -1,6 +1,6 @@
 # Update a formula to latest GitHub release
-# Usage: just update-formula curse
-#        just update-formula curse --force
+# Usage: just update-formula mast
+#        just update-formula mast --force
 update-formula name force="":
     #!/usr/bin/env bash
     set -euo pipefail
